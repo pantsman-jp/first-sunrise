@@ -1,4 +1,4 @@
-# 初日の出
+# 初日の出シミュレーター
 
 [English](README.en.md)
 

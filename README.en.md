@@ -1,4 +1,4 @@
-# First Sunrise
+# First Sunrise Simulator
 
 [日本語](README.md)
 
